@@ -1,0 +1,14 @@
+model Gym {
+    id String @id @default(uuid())
+    name String
+    description String?
+    phone String?
+    latitude Decimal
+    longitude Decimal
+    created_at DateTime @default(now())
+    updated_at DateTime @default(now())
+
+    checkIns CheckIn[]
+
+    @@map("gyms")
+}
